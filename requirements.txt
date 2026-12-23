@@ -1,0 +1,2 @@
+# VulnScan Pro - لا توجد تبعيات خارجية (stdlib فقط)
+# Python >= 3.10
